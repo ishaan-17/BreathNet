@@ -2,7 +2,8 @@
 <p>
 </p>
 
-> Built in collaboration with my teammates Seongjun and Vishnu. Re-uploaded code to my profile for visibility.
+> Built in collaboration with my teammates Seongjun and Parth. Re-uploaded code to my profile for visibility.
+
 This repository contains a deep learning model for classifying respiratory diseases (Asthma, Bronchiectasis, COPD) based on Volatile Organic Compound (VOC) profiles. The model is built with TensorFlow/Keras and is trained on a combination of real and synthetically generated data.
 
 
